@@ -57,7 +57,7 @@
   </a>
 </p>
 
-Disclaimer : Right now everything is saved to local storage since this is intended only for personal usage, you may fork it and extend it to connect with a cloud sync platform, that way you don't risk losing any saved data.
+Disclaimer : Right now everything is saved to local storage since this is intended only for personal usage, you may fork it and extend it to connect with a cloud sync platform, that way you don't risk losing any saved data. 
 
 ---
 
